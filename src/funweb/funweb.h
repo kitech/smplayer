@@ -3,8 +3,11 @@
 
 #include <QtCore>
 #include <QtGui>
-#include <QtWidgets>
+//#include <QtWidgets>
 #include <QtNetwork>
+#include <QWidget>
+#include <QTextDocument>
+#include <QJsonDocument>
 
 namespace Ui {
     class FunWeb;

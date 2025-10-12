@@ -20,8 +20,8 @@
 #include "smplayer.h"
 
 // #include "pyapi.h"
-#include "funapi.h"
-#include "funweb.h"
+//#include "funapi.h"
+//#include "funweb.h"
 
 
 int main( int argc, char ** argv ) 

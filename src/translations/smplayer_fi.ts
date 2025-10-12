@@ -1016,434 +1016,38 @@ Haluatko ylikirjoittaa sen?</translation>
         <source>The CDROM / DVD drives are not configured yet.
 The configuration dialog will be shown now, so you can do it.</source>
         <translation>CDROM / DVD asemia ei ole viel√§ asetettu.
-Asetus-ikkuna n√§ytet√§√§√§n, jotta voit tehd√§ sen.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="3911"/>
-        <source>Select the Blu-ray folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="3924"/>
-        <source>Choose a directory</source>
-        <translation>Valitse kansio</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="3960"/>
-        <source>Subtitles</source>
-        <translation>Tekstitykset</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4394"/>
-        <source>New version available</source>
-        <translation>Uusi versio saatavilla</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4395"/>
-        <source>A new version of SMPlayer is available.</source>
-        <translation>Uusi versio SMPlayerista on saatavilla.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4396"/>
-        <source>Installed version: %1</source>
-        <translation>Asennettu versio: %1</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4397"/>
-        <source>Available version: %1</source>
-        <translation>Saatavilla oleva versio: %1</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4398"/>
-        <source>Would you like to know more about this new version?</source>
-        <translation>Haluatko lis√§tietoja uudesta versiosta?</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4526"/>
-        <source>Error detected</source>
-        <translation>Virhe havaittu</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4527"/>
-        <source>Unfortunately this video can&apos;t be played.</source>
-        <translation>Valitettavasti t√§t√§ videota ei voi toistaa.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4714"/>
-        <source>Playing %1</source>
-        <translation>Toistaa %1</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4715"/>
-        <source>Pause</source>
-        <translation>Tauko</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4716"/>
-        <source>Stop</source>
-        <translation>Pys√§yt√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1535"/>
-        <source>Play / Pause</source>
-        <translation>Toista / Tauko</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1538"/>
-        <source>Pause / Frame step</source>
-        <translation>Tauko / Kuva-askel</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1610"/>
-        <location filename="../basegui.cpp" line="1619"/>
-        <source>U&amp;nload</source>
-        <translation>P&amp;oista k√§yt√∂st√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1496"/>
-        <source>V&amp;CD</source>
-        <translation>V&amp;CD</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1505"/>
-        <source>C&amp;lose</source>
-        <translation>S&amp;ulje</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1657"/>
-        <source>View &amp;info and properties...</source>
-        <translation>Katso t&amp;ietoja ja ominaisuudet...</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1573"/>
-        <source>Zoom &amp;-</source>
-        <translation>Zoomaus &amp;-</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1574"/>
-        <source>Zoom &amp;+</source>
-        <translation>Zoomaus &amp;+</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1575"/>
-        <source>&amp;Reset</source>
-        <translation>&amp;Nollaa</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1579"/>
-        <source>Move &amp;left</source>
-        <translation>Siirr√§ &amp;vasemmalle</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1580"/>
-        <source>Move &amp;right</source>
-        <translation>Siirr√§ &amp;oikealle</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1581"/>
-        <source>Move &amp;up</source>
-        <translation>Siirr√§ &amp;yl√∂s</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1582"/>
-        <source>Move &amp;down</source>
-        <translation>Siirr√§ &amp;alas</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1628"/>
-        <source>&amp;Previous line in subtitles</source>
-        <translation>&amp;Edellinen rivi tekstityksess√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1630"/>
-        <source>N&amp;ext line in subtitles</source>
-        <translation>S&amp;euraava rivi tekstityksess√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1973"/>
-        <location filename="../basegui.cpp" line="1974"/>
-        <location filename="../basegui.cpp" line="1975"/>
-        <source>-%1</source>
-        <translation>-%1</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1977"/>
-        <location filename="../basegui.cpp" line="1978"/>
-        <location filename="../basegui.cpp" line="1979"/>
-        <source>+%1</source>
-        <translation>+%1</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1706"/>
-        <source>Dec volume (2)</source>
-        <translation>V√§henn√§ √§√§nenvoimakuutta (2)</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1501"/>
-        <source>&amp;Blu-ray from drive</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1502"/>
-        <source>Blu-&amp;ray from folder...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1552"/>
-        <source>&amp;Half speed</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1568"/>
-        <source>Thumb&amp;nail Generator...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1594"/>
-        <source>Debanding (&amp;gradfun)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1637"/>
-        <source>Find subtitles at &amp;OpenSubtitles.org...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1647"/>
-        <source>&amp;Default</source>
-        <comment>subfps menu</comment>
-        <translation>&amp;Oletus</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1672"/>
-        <source>First Steps &amp;Guide</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1678"/>
-        <source>Update &amp;Youtube code</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1681"/>
-        <source>&amp;Open configuration folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1683"/>
-        <source>&amp;Donate</source>
-        <translation>&amp;Lahjoita</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1707"/>
-        <source>Inc volume (2)</source>
-        <translation>Lis√§√§ √§√§nenvoimakuutta (2)</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1710"/>
-        <source>Exit fullscreen</source>
-        <translation>Poistu kokoruudusta</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1712"/>
-        <source>OSD - Next level</source>
-        <translation>Kuvaruutun√§ytt√∂ - Seuraava taso</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1713"/>
-        <source>Dec contrast</source>
-        <translation>V√§henn√§ kontrastia</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1714"/>
-        <source>Inc contrast</source>
-        <translation>Lis√§√§ kontrastia</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1715"/>
-        <source>Dec brightness</source>
-        <translation>V√§henn√§ kirkkautta</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1716"/>
-        <source>Inc brightness</source>
-        <translation>Lis√§√§ kirkkautta</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1717"/>
-        <source>Dec hue</source>
-        <translation>V√§henn√§ v√§ris√§vy√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1718"/>
-        <source>Inc hue</source>
-        <translation>Lis√§√§ v√§ris√§vy√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1719"/>
-        <source>Dec saturation</source>
-        <translation>V√§henn√§ kyll√§st√§mist√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1721"/>
-        <source>Dec gamma</source>
-        <translation>V√§henn√§ gammaa</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1724"/>
-        <source>Next audio</source>
-        <translation>Seuraava √§√§ni</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1725"/>
-        <source>Next subtitle</source>
-        <translation>Seuraava tekstitys</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1726"/>
-        <source>Next chapter</source>
-        <translation>Seuraava kappale</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1727"/>
-        <source>Previous chapter</source>
-        <translation>Edellinen kappale</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1826"/>
-        <source>De&amp;noise</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1829"/>
-        <source>Blur/S&amp;harp</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1852"/>
-        <source>&amp;Off</source>
-        <comment>denoise menu</comment>
-        <translation type="unfinished">&amp;Ei k√§yt√∂ss√§</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1853"/>
-        <source>&amp;Normal</source>
-        <comment>denoise menu</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1854"/>
-        <source>&amp;Soft</source>
-        <comment>denoise menu</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1856"/>
-        <source>&amp;None</source>
-        <comment>unsharp menu</comment>
-        <translation type="unfinished">&amp;Ei mit√§√§n</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1857"/>
-        <source>&amp;Blur</source>
-        <comment>unsharp menu</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1858"/>
-        <source>&amp;Sharpen</source>
-        <comment>unsharp menu</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1892"/>
-        <source>&amp;6.1 Surround</source>
-        <translation type="unfinished">&amp;5.1 ymp√§r√∂id√§ {6.1 ?}</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1893"/>
-        <source>&amp;7.1 Surround</source>
-        <translation type="unfinished">&amp;5.1 ymp√§r√∂id√§ {7.1 ?}</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1898"/>
-        <source>&amp;Mono</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1899"/>
-        <source>Re&amp;verse</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1908"/>
-        <source>F&amp;rames per second</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1957"/>
-        <source>SMPlayer - MPlayer log</source>
-        <translation>SMPlayer - MPlayer-loki</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1960"/>
-        <source>SMPlayer - SMPlayer log</source>
-        <translation>SMPlayer - SMPlayer-loki</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4481"/>
-        <source>Unfortunately due to changes in the Youtube page, this video can&apos;t be played.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4488"/>
-        <location filename="../basegui.cpp" line="4496"/>
-        <source>Problems with Youtube</source>
-        <translation>Ongelmia Youtuben kanssa</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4484"/>
-        <source>Unfortunately due to changes in the Youtube page, the video &apos;%1&apos; can&apos;t be played.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4490"/>
-        <source>Do you want to update the Youtube code? This may fix the problem.</source>
-        <translation>Haluatko p√§ivitt√§√§ Youtube-koodin? Se saattaa korjata ongelman.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="4498"/>
-        <source>Maybe updating SMPlayer could fix the problem.</source>
-        <translation>SMPlayerin p√§ivitt√§misen saattaa korjata ongelman.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="5221"/>
-        <source>The YouTube Browser couldn&apos;t be launched.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="5222"/>
-        <source>Be sure %1 is installed.</source>
-        <translation>Varmista, ett√§ %1 on asennettu.</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="1943"/>
-        <source>S&amp;hare SMPlayer with your friends</source>
-        <translation>Jaa SMPlayer yst&amp;√§villesi</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="2930"/>
-        <location filename="../basegui.cpp" line="3564"/>
-        <source>Information</source>
-        <translation>Tiedot</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="2931"/>
-        <source>You need to restart SMPlayer to use the new GUI.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="3345"/>
+Asetus-ikkuna n√§ytet√§√§√§n, jotta voit tehd√§ sen.</translat                                                                                                                                                          ):                    Äuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    Çuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    Ñuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    Üuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    àuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               
+):                    äuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    åuq                                                                                                                                                                                                                                                                                                                           Ïè      ù      name greek-mbrola-1
+language el 7
+gender male
+
+pitch 82 117
+voicing 65
+mbrola gr2 gr2_phtrans
+                                                           ):                    éuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    êuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    íuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    îuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    ñuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    òuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    öuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ):                    úuq                                                                                                                                                                                                                                                                                                                           Ïè      ù      name en-greek
+language en 9
+gender male
+
+pitch 82 117
+voicing 65
+mbrola gr2 gr2_phtrans
+                                                                 ):                    ûuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                                ):                    †uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               "):                    ¢uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               $):                    §uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               &):                    ¶uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ():                    ®uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               *):                    ™uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               ,):                    ¨uq                                                                                                                                                                                                                                                                                                                           Ïè      ù      name mbrola-icelandic
+language is 6
+gender male
+
+voicing 180
+mbrola ic1 ic1_phtrans
+ 
+                                                                   .):                    Æuq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               0):                    ∞uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               2):                    ≤uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               4):                    ¥uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               6):                    ∂uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               8):                    ∏uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               :):                    ∫uq                                                                                                                                                                                                                                                                                                                           Ïè      ù                                                                                                                                                               <):                    ºuq                                                                                                                                                                                                                                                                                                                           Ïè      ù      <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title >):   ssion: Farstream æuq    Manual</title>
+<meta name="generator" content="DocBook XSL Stylesheets V1.78.1">
+<link rel="home" href="index.html" title="Farstream Plugins Manual">
+<link rel="up" href="ch03.html" title="MSN Webcam plugin">
+<link rel="prev" href="FsMsnParticipant.html" title="FsMsnParticipant">
+<link rel="next" href="farstreÏè      ù      ename="../basegui.cpp" line="3345"/>
         <source>Confirm deletion - SMPlayer</source>
         <translation>Vahvista poisto - SMPlayer</translation>
     </message>
